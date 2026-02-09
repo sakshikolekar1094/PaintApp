@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fitsSystemWindows="true">
+
+    <!-- DRAWING AREA -->
+    <com.example.app_paint.PaintView
+        android:id="@+id/paintView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomToolbar"
+        android:background="#FFFFFF" />
+
+    <!-- PREVIOUS BUTTON -->
+    <ImageButton
+        android:id="@+id/btnPrev"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="8dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_media_previous"
+        android:onClick="prevPage"
+        android:elevation="8dp"/>
+
+    <!-- NEXT BUTTON -->
+    <ImageButton
+        android:id="@+id/btnNext"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="8dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_media_next"
+        android:onClick="nextPage"
+        android:elevation="8dp"/>
+
+    <!-- BOTTOM TOOLBAR -->
+    <LinearLayout
+        android:id="@+id/bottomToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:padding="10dp"
+        android:gravity="center"
+        android:background="#EDEDED"
+        android:elevation="4dp">
+
+        <HorizontalScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="6dp">
+
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/pencil"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="6dp"
+                    android:onClick="free" />
+
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/eraser"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="eraser"/>
+
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/clear"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="clearCanvas"/>
+
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/saveimg"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                   android:onClick="saveDrawing"/>
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/shapes"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="pickShape"/>
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/size"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="pickSize"/>
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/colour"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="pickColor"/>
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/pdfopen"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="openPdf"/>
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/gallary"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="openImage"/>
+
+
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/highlighter"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="highlight"/>
+                <ImageButton
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/savepdf"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    android:onClick="savePdf"/>
+
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+
+</RelativeLayout>
